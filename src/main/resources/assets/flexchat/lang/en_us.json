@@ -1,0 +1,13 @@
+{
+  "itemGroup.flexchat": "Example Mod Tab",
+  "block.flexchat.example_block": "Example Block",
+  "item.flexchat.example_item": "Example Item",
+
+  "flexchat.configuration.title": "FlexChat Configs",
+  "flexchat.configuration.section.flexchat.common.toml": "FlexChat Configs",
+  "flexchat.configuration.section.flexchat.common.toml.title": "FlexChat Configs",
+  "flexchat.configuration.items": "Item List",
+  "flexchat.configuration.logDirtBlock": "Log Dirt Block",
+  "flexchat.configuration.magicNumberIntroduction": "Magic Number Text",
+  "flexchat.configuration.magicNumber": "Magic Number"
+}
